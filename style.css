@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.basic-card{
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 6px 4px rgba(0, 0, 0, 0.3);
+    position: relative; /* Para contener mejor los elementos */
+    overflow: hidden;
+}
+
+.image-card{
+    position: relative; /* Base para el posicionamiento absoluto */
+    width: 100%;
+    height: 180px;
+    margin-bottom: 64px;
+}
+
+.fondo{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%; /* Ocupa todo el alto del contenedor */
+    object-fit: cover; /* Asegura que la imagen de fondo se ajuste */
+    border-bottom: 4px solid #2e2e2e;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.perfil{
+    position: absolute;
+    bottom: -50px; /* Posición desde abajo del contenedor */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 128px;
+    height: 128px;
+    border-radius: 100px;
+    border: 4px solid #2e2e2e;
+    z-index: 2;
+}
+
+.img-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fa-location-dot{
+    padding-right: 4px;
+    color: #2e2e2e;
+}
+
+.text-card{
+    text-align: center;
+    padding: 0 20px;
+    margin-top: 0;
+}
+
+span{
+    color: #2e2e2e;
+}
+
+p{
+    text-align: left;
+    margin: 30px;
+    margin-bottom: 30px;
+}
